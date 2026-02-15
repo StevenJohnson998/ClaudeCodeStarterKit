@@ -1,0 +1,39 @@
+# {{PROJECT_NAME}}
+
+## Context
+{{PROJECT_DESCRIPTION}}
+
+## Stack
+{{STACK_DESCRIPTION}}
+
+## Modules
+
+**Read `.claude/modules.json` at the start of each session.**
+
+This project uses the Claude Code Starter Kit with modular rules.
+Each module can be enabled or disabled independently. Only follow rules from **enabled** modules.
+Check `modules.json` to see current state, or run: `bash .claude/modules.sh`
+
+Available modules:
+- `documentation` — Update docs in same session as code changes
+- `afk-mode` — 3-strike rule for autonomous work
+- `git-workflow` — Conventional commits, branch strategy, secret detection
+
+Rules for enabled modules are in `.claude/rules/`. Hooks enforce them automatically.
+
+## Project Structure
+```
+{{PROJECT_STRUCTURE}}
+```
+
+## Environments
+| Environment | Access | Notes |
+|-------------|--------|-------|
+{{ENVIRONMENTS_TABLE}}
+
+## Quick Reference
+- Infrastructure doc: `{{INFRA_DOC}}`
+- Main branch: `{{MAIN_BRANCH}}`
+- Deploy command: `{{DEPLOY_COMMAND}}`
+- Test command: `{{TEST_COMMAND}}`
+- Toggle modules: `bash .claude/modules.sh enable|disable <module>`

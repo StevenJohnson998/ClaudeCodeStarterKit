@@ -1,0 +1,39 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash {{PROJECT_ROOT}}/.claude/hooks/module-gate.sh git-workflow pre-commit-guard.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash {{PROJECT_ROOT}}/.claude/hooks/module-gate.sh afk-mode afk-watchdog.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash {{PROJECT_ROOT}}/.claude/hooks/module-gate.sh documentation doc-sync-check.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

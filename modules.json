@@ -1,0 +1,22 @@
+{
+  "modules": {
+    "documentation": {
+      "enabled": true,
+      "rule": "rules/documentation.md",
+      "hooks": ["hooks/doc-sync-check.sh"],
+      "description": "Update docs in same session as code changes"
+    },
+    "afk-mode": {
+      "enabled": true,
+      "rule": "rules/afk-mode.md",
+      "hooks": ["hooks/afk-watchdog.sh"],
+      "description": "Autonomous build: backup first, build without asking, stop after 3 failures"
+    },
+    "git-workflow": {
+      "enabled": true,
+      "rule": "rules/git-workflow.md",
+      "hooks": ["hooks/pre-commit-guard.sh"],
+      "description": "Conventional commits, branch strategy, secret detection"
+    }
+  }
+}
